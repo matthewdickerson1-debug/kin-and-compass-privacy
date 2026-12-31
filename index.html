@@ -24,7 +24,7 @@ li { margin: .4rem 0 }
 <li>Location: where the phone is, how exact that is, the time, the speed, the direction and the height. If you join a family and allow it, the app collects this even when it's closed or not in use, so that your family can see you on the map, get alerts when you arrive or leave, and look at past trips.</li>
 <li>Battery: how full the phone's battery is and whether it's charging.</li>
 <li>What you enter: the name you go by, the picture or sign you choose, saved places, alerts, planned trips, and messages such as "On my way".</li>
-<li>What you look for: the words you search for and the places you ask directions to. They're sent to your family's server to be answered.</li>
+<li>What you look for: the words you search for and the places you ask directions to. They're sent to your family's server to be answered. So is an address that you open or share from another app into this one.</li>
 </ul>
 <p>While directions are on, the app uses the phone's location for them too. The app has no access to your contacts, messages or other files. A picture is only taken from the phone when you pick it.</p>
 <h2>Who sees it</h2>
@@ -32,20 +32,20 @@ li { margin: .4rem 0 }
 <li>The people in your family groups see where you are, where you went, how fast, and your phone's battery. The app names them before it asks for your location.</li>
 <li>Whoever runs your family's server can reach what's kept on it.</li>
 <li>If the server shares with Home Assistant, which the same person sets up, that system gets your location too.</li>
-<li>If your family is paired with another family, the people you're shown to there see you, and that family's server keeps a copy. The app names them as well.</li>
+<li>If your family is paired with another family, the people you're shown to there see you. The app names them as well. If the other family uses a Traccar server, that server keeps a copy.</li>
 <li>If you switch on "Show on the car's screen", the program that runs that screen, such as Google's Android Auto, gets the picture of the map and the next turn with its distance.</li>
 <li>Spoken directions use a voice that works on the phone, without the network.</li>
 </ul>
 <p>Google Play installs and updates the app. What Google learns from that is covered by Google's own privacy policy.</p>
 <h2>How it's protected</h2>
-<p>The app reaches the server through an encrypted connection (HTTPS). Only for a server inside your own home network may it do without. Each phone has a private key of its own, and only gets what its person may see. What the app keeps on the phone is in its own storage, which other apps can't read, and is left out of Android's cloud backups.</p>
+<p>The app reaches the server through an encrypted connection (HTTPS). Only for a server inside your own home network may it do without. Each phone has a private key of its own, which is never part of a web address, and only gets what its person may see. What the app keeps on the phone is in its own storage, which other apps can't read, and is left out of Android's cloud backups.</p>
 <h2>How long it's kept</h2>
 <p>Past locations are kept on your family's server for a year, unless whoever runs it set another time. After that they're deleted. Names, pictures and saved places are kept until they're changed or the person is removed.</p>
 <h2>Your choices</h2>
 <ul>
 <li>Pause: you can pause sharing, or ask a grown-up of your family to allow it. What happens meanwhile isn't kept.</li>
 <li>Stop: "Take this phone out of the family" in the settings stops sharing and deletes what the app keeps on the phone. You can also take the location permission away in Android's settings.</li>
-<li>Delete: ask whoever runs your family's server to remove you. That deletes your past locations and saved places there. The developer can't do it, because the developer doesn't have them. A paired family's server has to be asked separately.</li>
+<li>Delete: ask whoever runs your family's server to remove you. That deletes your past locations and saved places there. The developer can't do it, because the developer doesn't have them. If a paired family's Traccar server has a copy, whoever runs that has to be asked separately.</li>
 </ul>
 <h2>Children</h2>
 <p>A child uses the app only as part of a family, set up by a grown-up who runs the server or was invited to it. The phone shows a notice for as long as it shares the location, unless the app's notices are switched off, and the child can always see who sees them.</p>
